@@ -1,61 +1,80 @@
 
 # Path-State-Dependent Aging-Direction Sensitivity in CMOS NOR2 Chains
 
-Research data and reproducibility materials accompanying the IEEE Access publication (2026).
+**IEEE Access, 2026**
 
-**Maohan Sun — First and Corresponding Author**
+Maohan Sun, Jinghua Sun, and Tianrun Wang
+
+Maohan Sun — First and Corresponding Author
 
 [Published Article](https://doi.org/10.1109/ACCESS.2026.3753436) |
-[IEEE DataPort](https://doi.org/10.21227/f9f2-9s58)
+[IEEE DataPort](https://doi.org/10.21227/f9f2-9s58) |
+[Research Data](NOR2_Supplementary_Data_FINAL7_SUBMISSION_CLEAN/) |
+[Source Code and Netlists](SCI1_Reproducibility/) |
+[Reproduction Guide](SCI1_Reproducibility/selected_domain/README_REPRODUCE.md)
 
 ## Research Overview
 
 This study investigates how circuit path states affect the relative delay sensitivity to nMOS and pMOS threshold-voltage perturbations in CMOS NOR2 gate chains.
 
-Transistor-level SPICE simulations are used to examine the effects of circuit configuration, chain length, and transistor-stack position on aging-direction sensitivity.
+Transistor-level SPICE simulations examine the effects of circuit configuration, chain length, and transistor-stack position on aging-direction sensitivity.
 
 ## Key Findings
 
 - The dominant side of delay degradation can change with circuit path states and chain length.
-- The proposed stage-level model correctly predicts the dominant aging direction in 316 of 320 held-out cases.
+- The stage-level model correctly predicts the dominant aging direction in 316 of 320 held-out cases.
 - Cross-simulator verification supports the numerical consistency of the reported results.
 
-## Research Methodology
+## Repository Contents
 
-1. Transistor-level CMOS circuit modeling.
-2. Controlled threshold-voltage perturbations.
-3. Propagation-delay extraction and sensitivity analysis.
-4. Stage-level predictive modeling.
-5. Independent numerical verification and cross-simulator comparison.
+| Resource | Contents |
+|---|---|
+| [Research Dataset](NOR2_Supplementary_Data_FINAL7_SUBMISSION_CLEAN/) | 41 scientific CSV files, data index, column dictionary, and original documentation |
+| [Selected-Domain Reproduction](SCI1_Reproducibility/selected_domain/) | 198 original SPICE input decks covering 66 selected path points |
+| [Python Simulation Tools](SCI1_Reproducibility/selected_domain/tools/) | Original simulation and model-preparation programs |
+| [Supplementary Evidence](SCI1_Reproducibility/derived_evidence/) | Calibration, multicycle verification, analysis scripts, and numerical evidence |
+| [Reproducibility Documentation](SCI1_Reproducibility/README.md) | File provenance, integrity verification, and reproduction scope |
 
-## Data and Reproducibility
+## Reproducing the Results
 
-The archived reproducibility materials are available through IEEE DataPort:
+The IEEE DataPort archive contains the numerical data underlying the manuscript figures, tables, and supplementary analyses.
 
-**DOI: [10.21227/f9f2-9s58](https://doi.org/10.21227/f9f2-9s58)**
+The accompanying source-code package provides original SPICE netlists and Python tools for selected-domain numerical reproduction.
 
-The archive includes SPICE netlists, simulation scripts, verification programs, and numerical results for selected test conditions.
+### Requirements
 
-The original archived materials and accompanying documentation should be consulted for the simulation environment, model requirements, and execution procedures.
+- Python 3.6 or later
+- ngspice-46
+- Appropriate PTM 45 nm and 65 nm model libraries
 
-This GitHub repository currently serves as an index to the published article and its archived research materials.
+Third-party PTM model libraries must be obtained separately.
+
+### Source Deck Verification
+
+```bash
+cd SCI1_Reproducibility/selected_domain
+python tools/verify_source_decks.py
+```
+
+For model preparation, portable netlist generation, and simulation execution, follow the original [reproduction instructions](SCI1_Reproducibility/selected_domain/README_REPRODUCE.md).
+
+SHA-256 manifests are retained to support file-integrity verification.
 
 ## Scope and Limitations
 
-The threshold-voltage perturbations are controlled numerical probes. They are not calibrated predictions of physical BTI degradation or device lifetime.
+The selected-domain reproduction package covers 66 author-selected path points rather than every simulation reported in the article.
+
+Threshold-voltage perturbations represent controlled numerical probes, not silicon-calibrated predictions of physical BTI degradation or device lifetime.
 
 ## Related Research
 
-**Characterization-History Dependence of Threshold-Voltage Sensitivity in NOR2 Gate Chains**
-
-[Open Data and Reproducibility Materials](https://doi.org/10.5281/zenodo.23911543)
-
-**GF180MCU Ring-Oscillator Test Chip**
-
-[Source Code and Technical Documentation](https://github.com/maohansun/-tt-gf180-ro-aging)
+- [Characterization-History Dependence of Threshold-Voltage Sensitivity in NOR2 Gate Chains](https://github.com/maohansun/nor2-history-sensitivity)
+- [GF180MCU Ring-Oscillator Test Chip](https://github.com/maohansun/-tt-gf180-ro-aging)
 
 ## Citation
 
-Path-State-Dependent Aging-Direction Sensitivity in CMOS NOR2 Chains. IEEE Access, 2026.
+Sun, M., Sun, J., and Wang, T. (2026).
+Path-State-Dependent Aging-Direction Sensitivity in CMOS NOR2 Chains.
+IEEE Access.
 
 DOI: 10.1109/ACCESS.2026.3753436
