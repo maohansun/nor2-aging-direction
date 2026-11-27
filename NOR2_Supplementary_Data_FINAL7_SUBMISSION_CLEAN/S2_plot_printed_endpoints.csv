@@ -1,0 +1,3 @@
+corner_id,node,VDD,temp_C,N,transition,stage_index,stage_edge,d_j_ps,Q_dj_ps,source_csv,source_row_index,source_sha256,cumulative_dj_ps,printed_main_ps,main_source_row,stage_sum_ps,dataset_id
+S1C0135,PTM65,0.90,125.0,5,input_rise,5,fall,-0.872379087862641,2.0E-14,sources/C7_STAGE_DJ_PRECISION.csv,45,25e2d6e9b4de186e23a56c216b0984dbe0c6dcfcc3d595efb42c2c29cf9673dd,-0.004366394240330,-0.004,582,-0.004366394240330,C7_NATIVE_STAGE + MAIN_R2_2NS
+S1C0347,PTM45,0.95,125.0,9,input_rise,9,fall,-0.449491166734879,2.0E-14,sources/C7_STAGE_DJ_PRECISION.csv,99,25e2d6e9b4de186e23a56c216b0984dbe0c6dcfcc3d595efb42c2c29cf9673dd,-0.001402121689360,-0.001,306,-0.001402121689360,C7_NATIVE_STAGE + MAIN_R2_2NS

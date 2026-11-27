@@ -1,0 +1,696 @@
+file,column,meaning,unit,manuscript_symbol
+M_fig1b_cumulative.csv,stage,traceability field; not used in the manuscript,,
+M_fig1b_cumulative.csv,edge,Propagation edge,,t_PHL/t_PLH
+M_fig1b_cumulative.csv,source_family,traceability field; not used in the manuscript,,
+M_fig1b_cumulative.csv,config,Registered load/input-slew configuration,,L0S0/L0S1/L1S0/L1S1
+M_fig1b_cumulative.csv,dwell_ns,traceability field; not used in the manuscript,,
+M_fig1b_cumulative.csv,fresh_crossing_ps,traceability field; not used in the manuscript,,
+M_fig1b_cumulative.csv,n_only_crossing_ps,traceability field; not used in the manuscript,,
+M_fig1b_cumulative.csv,p_only_crossing_ps,traceability field; not used in the manuscript,,
+M_fig1b_cumulative.csv,Cn_ps,traceability field; not used in the manuscript,,
+M_fig1b_cumulative.csv,Cp_ps,traceability field; not used in the manuscript,,
+M_fig1b_cumulative.csv,run_ids,traceability field; not used in the manuscript,,
+M_fig1b_cumulative.csv,raw_sha256s,traceability field; not used in the manuscript,,
+M_fig1b_cumulative.csv,source_crossing_rows,traceability field; not used in the manuscript,,
+M_fig1b_endpoint_checks.csv,edge,Propagation edge,,t_PHL/t_PLH
+M_fig1b_endpoint_checks.csv,Cn7_ps,traceability field; not used in the manuscript,,
+M_fig1b_endpoint_checks.csv,Cp7_ps,traceability field; not used in the manuscript,,
+M_fig1b_endpoint_checks.csv,registered_Delta_n_ps,traceability field; not used in the manuscript,,
+M_fig1b_endpoint_checks.csv,registered_Delta_p_ps,traceability field; not used in the manuscript,,
+M_fig1b_endpoint_checks.csv,n_abs_error_ps,traceability field; not used in the manuscript,,
+M_fig1b_endpoint_checks.csv,p_abs_error_ps,traceability field; not used in the manuscript,,
+M_fig1b_endpoint_checks.csv,q_n_ps,traceability field; not used in the manuscript,,
+M_fig1b_endpoint_checks.csv,q_p_ps,traceability field; not used in the manuscript,,
+M_fig1b_endpoint_checks.csv,B_ps,Precision-aware classification half-width,ps,B
+M_fig1b_endpoint_checks.csv,Ddir_ps,Directional difference between p-side and n-side delay increments,ps,D_dir
+M_fig1b_endpoint_checks.csv,final_class,traceability field; not used in the manuscript,,
+M_fig1b_endpoint_checks.csv,q_semantics,traceability field; not used in the manuscript,,
+M_fig1b_endpoint_checks.csv,endpoint_sha256,traceability field; not used in the manuscript,,
+M_fig1b_endpoint_checks.csv,status,traceability field; not used in the manuscript,,
+M_fig1c_length_split.csv,N,Chain length,stages,N
+M_fig1c_length_split.csv,split,traceability field; not used in the manuscript,,
+M_fig1c_length_split.csv,source_type,traceability field; not used in the manuscript,,
+M_fig1c_length_split.csv,source_sha256,traceability field; not used in the manuscript,,
+M_fig1c_stage_roles.csv,edge,Propagation edge,,t_PHL/t_PLH
+M_fig1c_stage_roles.csv,j,traceability field; not used in the manuscript,,
+M_fig1c_stage_roles.csv,N,Chain length,stages,N
+M_fig1c_stage_roles.csv,role,traceability field; not used in the manuscript,,
+M_fig1c_stage_roles.csv,observed_direction,traceability field; not used in the manuscript,,
+M_fig1c_stage_roles.csv,run_ids,traceability field; not used in the manuscript,,
+M_fig1c_stage_roles.csv,raw_sha256s,traceability field; not used in the manuscript,,
+M_fig1c_stage_roles.csv,source_domain,traceability field; not used in the manuscript,,
+M_fig1c_stage_roles.csv,class_rule,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,original_row_index,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,dc1_job_id,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,node,Predictive technology model identifier,,PTM65/PTM45
+M_fig2a_10mv_deviations.csv,polarity,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,temp_C,Temperature,degree C,T
+M_fig2a_10mv_deviations.csv,solver,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,criterion_nA,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,target_mV,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,signed_knob_V,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,x_mV,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,y_mV,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,effective_shift_signed_mV,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,final_model_sha256,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,fresh_threshold_V,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,aged_threshold_V,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,dc1_sha256,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,native_binding,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,display_role,traceability field; not used in the manuscript,,
+M_fig2a_10mv_deviations.csv,deviation_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,node,Predictive technology model identifier,,PTM65/PTM45
+M_fig2a_envelope.csv,polarity,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,grid_index,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,x_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,common_x_min_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,common_x_max_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,derived_not_observation,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,y_T25_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,y_T55_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,y_T85_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,y_T105_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,y_T125_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,y_min_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,y_max_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,min_temperature_C,traceability field; not used in the manuscript,,
+M_fig2a_envelope.csv,max_temperature_C,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,node,Predictive technology model identifier,,PTM65/PTM45
+M_fig2a_envelope_lineage.csv,polarity,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,grid_index,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,x_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,temperature_C,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,left_cell,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,right_cell,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,left_source_row,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,right_source_row,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,left_x_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,left_y_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,right_x_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,right_y_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,left_weight,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,right_weight,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,y_mV,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,extrapolation,traceability field; not used in the manuscript,,
+M_fig2a_envelope_lineage.csv,source_sha256,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,original_row_index,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,dc1_job_id,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,node,Predictive technology model identifier,,PTM65/PTM45
+M_fig2a_samples.csv,polarity,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,temp_C,Temperature,degree C,T
+M_fig2a_samples.csv,solver,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,criterion_nA,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,target_mV,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,signed_knob_V,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,x_mV,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,y_mV,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,effective_shift_signed_mV,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,final_model_sha256,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,fresh_threshold_V,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,aged_threshold_V,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,dc1_sha256,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,native_binding,traceability field; not used in the manuscript,,
+M_fig2a_samples.csv,display_role,traceability field; not used in the manuscript,,
+M_fig4_stack_exchange_pairs252.csv,paired_index,Unique identifier for one matched original-position / swapped-position stack pair.,,
+M_fig4_stack_exchange_pairs252.csv,node,Predictive technology model identifier,,PTM65/PTM45
+M_fig4_stack_exchange_pairs252.csv,VDD,Supply voltage,V,V_DD
+M_fig4_stack_exchange_pairs252.csv,temp_C,Temperature,degree C,T
+M_fig4_stack_exchange_pairs252.csv,N,Chain length,stages,N
+M_fig4_stack_exchange_pairs252.csv,history_id,Input-history acquisition condition shared by both members of the matched pair; H_CONDITIONED denotes the conditioned-history acquisition defined in Section II-D.,,
+M_fig4_stack_exchange_pairs252.csv,edge,Propagation edge,,t_PHL/t_PLH
+M_fig4_stack_exchange_pairs252.csv,original_vehicle_id,Circuit identifier for the original stack-position member.,,
+M_fig4_stack_exchange_pairs252.csv,swapped_vehicle_id,Circuit identifier for the stack-swapped member.,,
+M_fig4_stack_exchange_pairs252.csv,original_delta_n_ps,nMOS-only delay increment of the original-position member in the conditioned-history acquisition.,,
+M_fig4_stack_exchange_pairs252.csv,original_delta_p_ps,pMOS-only delay increment of the original-position member in the conditioned-history acquisition.,,
+M_fig4_stack_exchange_pairs252.csv,original_D_dir_ps,D_dir of the original-position member in the conditioned-history acquisition.,,
+M_fig4_stack_exchange_pairs252.csv,original_dominance,Direction classification assigned to the original-position member in the matched-pair source.,,
+M_fig4_stack_exchange_pairs252.csv,swapped_delta_n_ps,nMOS-only delay increment of the swapped-position member.,,
+M_fig4_stack_exchange_pairs252.csv,swapped_delta_p_ps,pMOS-only delay increment of the swapped-position member.,,
+M_fig4_stack_exchange_pairs252.csv,swapped_D_dir_ps,D_dir of the swapped-position member.,,
+M_fig4_stack_exchange_pairs252.csv,swapped_dominance,Direction classification assigned to the swapped-position member.,,
+M_fig4_stack_exchange_pairs252.csv,swap_minus_original_delta_n_ps,Swapped minus original-position nMOS-only increment.,,
+M_fig4_stack_exchange_pairs252.csv,swap_minus_original_delta_p_ps,Swapped minus original-position pMOS-only increment.,,
+M_fig4_stack_exchange_pairs252.csv,swap_minus_original_D_dir_ps,"Paired D_dir shift, swapped minus original-position.",,
+M_fig4_stack_exchange_pairs252.csv,strict_sign_flip,Whether the two matched pair members have opposite resolved D_dir signs according to the frozen paired-source rule.,,
+M_fig4_stack_exchange_pairs252.csv,sign_transition,Recorded direction-class transition from original position to swapped position.,,
+M_fig4_stack_exchange_pairs252.csv,paired_shift_sign,Sign of the paired swap-minus-original D_dir shift.,,
+M_fig4_stack_exchange_pairs252.csv,tie_epsilon_ps,Source tie/deadband parameter used by the frozen paired-stack classification.,,
+S10_loaded_subset_solver_comparison_60.csv,N,Chain length,stages,N
+S10_loaded_subset_solver_comparison_60.csv,VDD,Supply voltage,V,V_DD
+S10_loaded_subset_solver_comparison_60.csv,abs_diff_ps,traceability field; not used in the manuscript,,
+S10_loaded_subset_solver_comparison_60.csv,edge,Propagation edge,,t_PHL/t_PLH
+S10_loaded_subset_solver_comparison_60.csv,hs_Ddir_ps,HSPICE: Ddir ps,ps,D_dir
+S10_loaded_subset_solver_comparison_60.csv,hs_class,HSPICE: class,,
+S10_loaded_subset_solver_comparison_60.csv,ng_Ddir_ps,ngspice: Ddir ps,ps,D_dir
+S10_loaded_subset_solver_comparison_60.csv,ng_class,ngspice: class,,
+S10_loaded_subset_solver_comparison_60.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S10_loaded_subset_solver_comparison_60.csv,runtime_valid,traceability field; not used in the manuscript,,
+S10_loaded_subset_solver_comparison_60.csv,temp_C,Temperature,degree C,T
+S10_main_map_solver_comparison_700.csv,corner_id,traceability field; not used in the manuscript,,
+S10_main_map_solver_comparison_700.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S10_main_map_solver_comparison_700.csv,VDD,Supply voltage,V,V_DD
+S10_main_map_solver_comparison_700.csv,temp_C,Temperature,degree C,T
+S10_main_map_solver_comparison_700.csv,N,Chain length,stages,N
+S10_main_map_solver_comparison_700.csv,metric,traceability field; not used in the manuscript,,
+S10_main_map_solver_comparison_700.csv,hspice_ddir_display_ps,HSPICE: ddir display ps,ps,D_dir
+S10_main_map_solver_comparison_700.csv,hspice_class,"Raw HSPICE class stored in the archived cross-solver join, used for the paired solver-sign comparison.",,
+S10_main_map_solver_comparison_700.csv,ngspice_ddir_ps,ngspice: ddir ps,ps,D_dir
+S10_main_map_solver_comparison_700.csv,ngspice_class,Raw sign-based ngspice class stored in the archived cross-solver join; it does not apply the main-map precision deadband B. Use S1_main_map_700_classifications.csv for the precision-aware main-map classification.,,
+S10_main_map_solver_comparison_700.csv,agreement,Equality indicator for the archived solver-class fields in this cross-solver join; the precision-aware main-map label is stored separately in S1_main_map_700_classifications.csv.,,
+S10_plot_solver_differences.csv,corner_id,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S10_plot_solver_differences.csv,VDD,Supply voltage,V,V_DD
+S10_plot_solver_differences.csv,temp_C,Temperature,degree C,T
+S10_plot_solver_differences.csv,N,Chain length,stages,N
+S10_plot_solver_differences.csv,metric,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,hspice_ddir_display_ps,HSPICE: ddir display ps,ps,D_dir
+S10_plot_solver_differences.csv,hspice_class,HSPICE: class,,
+S10_plot_solver_differences.csv,ngspice_ddir_ps,ngspice: ddir ps,ps,D_dir
+S10_plot_solver_differences.csv,ngspice_class,ngspice: class,,
+S10_plot_solver_differences.csv,agreement,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,source_csv,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,source_row_index,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,source_sha256,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,dataset_id,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,x,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,y,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,Ddir_ps,Directional difference between p-side and n-side delay increments,ps,D_dir
+S10_plot_solver_differences.csv,signed_hs_ps,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,B_ps,Precision-aware classification half-width,ps,B
+S10_plot_solver_differences.csv,registered_ng_class,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,registered_hs_class,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,agree,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,main_source_row,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,edge,Propagation edge,,t_PHL/t_PLH
+S10_plot_solver_differences.csv,abs_diff_ps,traceability field; not used in the manuscript,,
+S10_plot_solver_differences.csv,hs_Ddir_ps,HSPICE: Ddir ps,ps,D_dir
+S10_plot_solver_differences.csv,hs_class,HSPICE: class,,
+S10_plot_solver_differences.csv,ng_Ddir_ps,ngspice: Ddir ps,ps,D_dir
+S10_plot_solver_differences.csv,ng_class,ngspice: class,,
+S10_plot_solver_differences.csv,runtime_valid,traceability field; not used in the manuscript,,
+S11_waveform_replay.csv,Test condition,traceability field; not used in the manuscript,,
+S11_waveform_replay.csv,Side,traceability field; not used in the manuscript,,
+S11_waveform_replay.csv,Edge,traceability field; not used in the manuscript,,
+S11_waveform_replay.csv,Pwave (ps),Propagated upstream-waveform contribution,ps,P_wave
+S11_waveform_replay.csv,Pself (ps),Stage-local contribution,ps,P_self
+S11_waveform_replay.csv,Ireplay (ps),Non-additive replay residual,ps,I_replay
+S11_waveform_replay.csv,Interpretation,traceability field; not used in the manuscript,,
+S12_stage_quantities_100.csv,source_line,traceability field; not used in the manuscript,,
+S12_stage_quantities_100.csv,topology,Logic topology,,NOR2/NAND2
+S12_stage_quantities_100.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S12_stage_quantities_100.csv,VDD,Supply voltage,V,V_DD
+S12_stage_quantities_100.csv,temp_C,Temperature,degree C,T
+S12_stage_quantities_100.csv,config,Registered load/input-slew configuration,,L0S0/L0S1/L1S0/L1S1
+S12_stage_quantities_100.csv,edge,Propagation edge,,t_PHL/t_PLH
+S12_stage_quantities_100.csv,dbar_plus_ps,Mean signed rising-output interior-stage contribution,ps,dbar_+
+S12_stage_quantities_100.csv,dbar_minus_ps,Mean negated falling-output interior-stage contribution,ps,dbar_-
+S12_stage_quantities_100.csv,rho_e,Ratio of interior class means,,rho_e=dbar_+/dbar_-
+S12_stage_quantities_100.csv,e1_ps,First-stage endpoint term,ps,e_1
+S12_stage_quantities_100.csv,eN_ps,Final-stage endpoint term,ps,e_N
+S12_stage_quantities_100.csv,A_ps,Main-text Eq. (4) intercept,ps,A
+S12_stage_quantities_100.csv,S_ps_per_stage,Main-text Eq. (4) slope,ps/stage,S
+S12_stage_quantities_100.csv,Nstar_derived,Stage-derived continuous zero,stages,N*
+S12_stage_quantities_100.csv,Nstar_source,traceability field; not used in the manuscript,,
+S12_stage_quantities_100.csv,observed_interval,traceability field; not used in the manuscript,,
+S12_stage_quantities_100.csv,observed_in_range_boundary,traceability field; not used in the manuscript,,
+S12_stage_quantities_100.csv,rho_ge_8_over_7,traceability field; not used in the manuscript,,
+S1_main_map_700_classifications.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S1_main_map_700_classifications.csv,VDD,Supply voltage,V,V_DD
+S1_main_map_700_classifications.csv,temp_C,Temperature,degree C,T
+S1_main_map_700_classifications.csv,N,Chain length,stages,N
+S1_main_map_700_classifications.csv,edge,Propagation edge,,t_PHL/t_PLH
+S1_main_map_700_classifications.csv,Ddir_ps,Directional difference between p-side and n-side delay increments,ps,D_dir
+S1_main_map_700_classifications.csv,Q_DDIR_ps,Combined printed-delay rounding uncertainty,ps,Q_DDIR
+S1_main_map_700_classifications.csv,B_ps,Precision-aware classification half-width,ps,B
+S1_main_map_700_classifications.csv,file_direction,traceability field; not used in the manuscript,,
+S1_main_map_700_classifications.csv,frozen_band_class,Frozen Section-II precision-aware class,,classification
+S1_main_map_700_classifications.csv,near_boundary_lt_0p01,traceability field; not used in the manuscript,,
+S1_plot_increment_pairs.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S1_plot_increment_pairs.csv,VDD,Supply voltage,V,V_DD
+S1_plot_increment_pairs.csv,temp_C,Temperature,degree C,T
+S1_plot_increment_pairs.csv,N,Chain length,stages,N
+S1_plot_increment_pairs.csv,edge,Propagation edge,,t_PHL/t_PLH
+S1_plot_increment_pairs.csv,Ddir_ps,Directional difference between p-side and n-side delay increments,ps,D_dir
+S1_plot_increment_pairs.csv,Q_DDIR_ps,Combined printed-delay rounding uncertainty,ps,Q_DDIR
+S1_plot_increment_pairs.csv,B_ps,Precision-aware classification half-width,ps,B
+S1_plot_increment_pairs.csv,file_direction,traceability field; not used in the manuscript,,
+S1_plot_increment_pairs.csv,frozen_band_class,Frozen Section-II precision-aware class,,classification
+S1_plot_increment_pairs.csv,near_boundary_lt_0p01,traceability field; not used in the manuscript,,
+S1_plot_increment_pairs.csv,source_csv,traceability field; not used in the manuscript,,
+S1_plot_increment_pairs.csv,source_row_index,traceability field; not used in the manuscript,,
+S1_plot_increment_pairs.csv,source_sha256,traceability field; not used in the manuscript,,
+S1_plot_increment_pairs.csv,dataset_id,traceability field; not used in the manuscript,,
+S1_plot_increment_pairs.csv,class,traceability field; not used in the manuscript,,
+S1_plot_increment_pairs.csv,delta_n_ps,traceability field; not used in the manuscript,,
+S1_plot_increment_pairs.csv,delta_p_ps,traceability field; not used in the manuscript,,
+S1_plot_increment_pairs.csv,increment_source_row,traceability field; not used in the manuscript,,
+S1_plot_increment_pairs.csv,grid_x,traceability field; not used in the manuscript,,
+S1_plot_increment_pairs.csv,grid_y,traceability field; not used in the manuscript,,
+S2_plot_cumulative.csv,corner_id,traceability field; not used in the manuscript,,
+S2_plot_cumulative.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S2_plot_cumulative.csv,VDD,Supply voltage,V,V_DD
+S2_plot_cumulative.csv,temp_C,Temperature,degree C,T
+S2_plot_cumulative.csv,N,Chain length,stages,N
+S2_plot_cumulative.csv,transition,Propagation edge,,t_PHL/t_PLH
+S2_plot_cumulative.csv,stage_index,Stage index,,j
+S2_plot_cumulative.csv,stage_edge,traceability field; not used in the manuscript,,
+S2_plot_cumulative.csv,d_j_ps,Signed per-stage directional contribution,ps,d_j
+S2_plot_cumulative.csv,Q_dj_ps,traceability field; not used in the manuscript,,
+S2_plot_cumulative.csv,source_csv,traceability field; not used in the manuscript,,
+S2_plot_cumulative.csv,source_row_index,traceability field; not used in the manuscript,,
+S2_plot_cumulative.csv,source_sha256,traceability field; not used in the manuscript,,
+S2_plot_cumulative.csv,cumulative_dj_ps,Cumulative signed stage contribution,ps,sum d_j
+S2_plot_printed_endpoints.csv,corner_id,traceability field; not used in the manuscript,,
+S2_plot_printed_endpoints.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S2_plot_printed_endpoints.csv,VDD,Supply voltage,V,V_DD
+S2_plot_printed_endpoints.csv,temp_C,Temperature,degree C,T
+S2_plot_printed_endpoints.csv,N,Chain length,stages,N
+S2_plot_printed_endpoints.csv,transition,Propagation edge,,t_PHL/t_PLH
+S2_plot_printed_endpoints.csv,stage_index,Stage index,,j
+S2_plot_printed_endpoints.csv,stage_edge,traceability field; not used in the manuscript,,
+S2_plot_printed_endpoints.csv,d_j_ps,Signed per-stage directional contribution,ps,d_j
+S2_plot_printed_endpoints.csv,Q_dj_ps,traceability field; not used in the manuscript,,
+S2_plot_printed_endpoints.csv,source_csv,traceability field; not used in the manuscript,,
+S2_plot_printed_endpoints.csv,source_row_index,traceability field; not used in the manuscript,,
+S2_plot_printed_endpoints.csv,source_sha256,traceability field; not used in the manuscript,,
+S2_plot_printed_endpoints.csv,cumulative_dj_ps,Cumulative signed stage contribution,ps,sum d_j
+S2_plot_printed_endpoints.csv,printed_main_ps,traceability field; not used in the manuscript,,
+S2_plot_printed_endpoints.csv,main_source_row,traceability field; not used in the manuscript,,
+S2_plot_printed_endpoints.csv,stage_sum_ps,traceability field; not used in the manuscript,,
+S2_plot_printed_endpoints.csv,dataset_id,traceability field; not used in the manuscript,,
+S2_stage_aggregates.csv,corner_id,traceability field; not used in the manuscript,,
+S2_stage_aggregates.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S2_stage_aggregates.csv,VDD,Supply voltage,V,V_DD
+S2_stage_aggregates.csv,temp_C,Temperature,degree C,T
+S2_stage_aggregates.csv,N,Chain length,stages,N
+S2_stage_aggregates.csv,transition,Propagation edge,,t_PHL/t_PLH
+S2_stage_aggregates.csv,sum_abs_dj_ps,traceability field; not used in the manuscript,,
+S2_stage_aggregates.csv,Q_sum_abs_dj_ps,traceability field; not used in the manuscript,,
+S2_stage_aggregates.csv,endpoint_Ddir_ps,traceability field; not used in the manuscript,,
+S2_stage_aggregates.csv,Q_residual_ps,traceability field; not used in the manuscript,,
+S2_stage_aggregates.csv,cancellation_pct,traceability field; not used in the manuscript,,
+S2_stage_aggregates.csv,cancellation_pct_low,traceability field; not used in the manuscript,,
+S2_stage_aggregates.csv,cancellation_pct_high,traceability field; not used in the manuscript,,
+S2_stage_contributions.csv,corner_id,traceability field; not used in the manuscript,,
+S2_stage_contributions.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S2_stage_contributions.csv,VDD,Supply voltage,V,V_DD
+S2_stage_contributions.csv,temp_C,Temperature,degree C,T
+S2_stage_contributions.csv,N,Chain length,stages,N
+S2_stage_contributions.csv,transition,Propagation edge,,t_PHL/t_PLH
+S2_stage_contributions.csv,stage_index,Stage index,,j
+S2_stage_contributions.csv,stage_edge,traceability field; not used in the manuscript,,
+S2_stage_contributions.csv,d_j_ps,Signed per-stage directional contribution,ps,d_j
+S2_stage_contributions.csv,Q_dj_ps,traceability field; not used in the manuscript,,
+S3_heldout_model_summary.csv,boundary_groups_compared,traceability field; not used in the manuscript,,
+S3_heldout_model_summary.csv,boundary_interval_accuracy,traceability field; not used in the manuscript,,
+S3_heldout_model_summary.csv,boundary_interval_exact,traceability field; not used in the manuscript,,
+S3_heldout_model_summary.csv,classified_comparable,traceability field; not used in the manuscript,,
+S3_heldout_model_summary.csv,config,Registered load/input-slew configuration,,L0S0/L0S1/L1S0/L1S1
+S3_heldout_model_summary.csv,correct_sign,traceability field; not used in the manuscript,,
+S3_heldout_model_summary.csv,heldout_total,traceability field; not used in the manuscript,,
+S3_heldout_model_summary.csv,max_abs_error_ps,traceability field; not used in the manuscript,,
+S3_heldout_model_summary.csv,mean_abs_error_ps,traceability field; not used in the manuscript,,
+S3_heldout_model_summary.csv,model,traceability field; not used in the manuscript,,
+S3_heldout_model_summary.csv,prediction_unresolved,traceability field; not used in the manuscript,,
+S3_heldout_model_summary.csv,sign_accuracy,traceability field; not used in the manuscript,,
+S3_heldout_predictions_320.csv,N,Chain length,stages,N
+S3_heldout_predictions_320.csv,VDD,Supply voltage,V,V_DD
+S3_heldout_predictions_320.csv,affine_Ddir_ps,endpoint-affine comparator: Ddir ps,ps,D_dir
+S3_heldout_predictions_320.csv,affine_abs_error_ps,endpoint-affine comparator: abs error ps,ps,
+S3_heldout_predictions_320.csv,affine_class,endpoint-affine comparator: class,,
+S3_heldout_predictions_320.csv,config,Registered load/input-slew configuration,,L0S0/L0S1/L1S0/L1S1
+S3_heldout_predictions_320.csv,edge,Propagation edge,,t_PHL/t_PLH
+S3_heldout_predictions_320.csv,eq13_Ddir_ps,restricted alternating-count model: Ddir ps,ps,D_dir
+S3_heldout_predictions_320.csv,eq13_abs_error_ps,restricted alternating-count model: abs error ps,ps,
+S3_heldout_predictions_320.csv,eq13_class,restricted alternating-count model: class,,
+S3_heldout_predictions_320.csv,eq13prime_Ddir_ps,"stage-derived model, main-text Eq. (4): Ddir ps",ps,D_dir
+S3_heldout_predictions_320.csv,eq13prime_abs_error_ps,"stage-derived model, main-text Eq. (4): abs error ps",ps,
+S3_heldout_predictions_320.csv,eq13prime_class,"stage-derived model, main-text Eq. (4): class",,
+S3_heldout_predictions_320.csv,majority_class,edge-majority baseline: class,,
+S3_heldout_predictions_320.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S3_heldout_predictions_320.csv,observed_Ddir_ps,traceability field; not used in the manuscript,,
+S3_heldout_predictions_320.csv,observed_Q_ps,traceability field; not used in the manuscript,,
+S3_heldout_predictions_320.csv,observed_class,traceability field; not used in the manuscript,,
+S3_heldout_predictions_320.csv,temp_C,Temperature,degree C,T
+S3_plot_heldout.csv,N,Chain length,stages,N
+S3_plot_heldout.csv,VDD,Supply voltage,V,V_DD
+S3_plot_heldout.csv,affine_Ddir_ps,endpoint-affine comparator: Ddir ps,ps,D_dir
+S3_plot_heldout.csv,affine_abs_error_ps,endpoint-affine comparator: abs error ps,ps,
+S3_plot_heldout.csv,affine_class,endpoint-affine comparator: class,,
+S3_plot_heldout.csv,config,Registered load/input-slew configuration,,L0S0/L0S1/L1S0/L1S1
+S3_plot_heldout.csv,edge,Propagation edge,,t_PHL/t_PLH
+S3_plot_heldout.csv,eq13_Ddir_ps,restricted alternating-count model: Ddir ps,ps,D_dir
+S3_plot_heldout.csv,eq13_abs_error_ps,restricted alternating-count model: abs error ps,ps,
+S3_plot_heldout.csv,eq13_class,restricted alternating-count model: class,,
+S3_plot_heldout.csv,eq13prime_Ddir_ps,"stage-derived model, main-text Eq. (4): Ddir ps",ps,D_dir
+S3_plot_heldout.csv,eq13prime_abs_error_ps,"stage-derived model, main-text Eq. (4): abs error ps",ps,
+S3_plot_heldout.csv,eq13prime_class,"stage-derived model, main-text Eq. (4): class",,
+S3_plot_heldout.csv,majority_class,edge-majority baseline: class,,
+S3_plot_heldout.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S3_plot_heldout.csv,observed_Ddir_ps,traceability field; not used in the manuscript,,
+S3_plot_heldout.csv,observed_Q_ps,traceability field; not used in the manuscript,,
+S3_plot_heldout.csv,observed_class,traceability field; not used in the manuscript,,
+S3_plot_heldout.csv,temp_C,Temperature,degree C,T
+S3_plot_heldout.csv,source_csv,traceability field; not used in the manuscript,,
+S3_plot_heldout.csv,source_row_index,traceability field; not used in the manuscript,,
+S3_plot_heldout.csv,source_sha256,traceability field; not used in the manuscript,,
+S3_plot_heldout.csv,stage_misclassified,traceability field; not used in the manuscript,,
+S4_paired_change_statistics.csv,B,traceability field; not used in the manuscript,,
+S4_paired_change_statistics.csv,bootstrap_percentile_2p5_ps,traceability field; not used in the manuscript,,
+S4_paired_change_statistics.csv,bootstrap_percentile_97p5_ps,traceability field; not used in the manuscript,,
+S4_paired_change_statistics.csv,canonical_key,traceability field; not used in the manuscript,,
+S4_paired_change_statistics.csv,derived_seed,traceability field; not used in the manuscript,,
+S4_paired_change_statistics.csv,fraction_predicted_decrease,traceability field; not used in the manuscript,,
+S4_paired_change_statistics.csv,hypothesis,traceability field; not used in the manuscript,,
+S4_paired_change_statistics.csv,master_seed,traceability field; not used in the manuscript,,
+S4_paired_change_statistics.csv,paired_median_deltaE_ps,traceability field; not used in the manuscript,,
+S4_paired_change_statistics.csv,pairs,traceability field; not used in the manuscript,,
+S4_paired_change_statistics.csv,verdict,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,E1_abs_ps,First-stage deviation from its interior class mean,ps,E_1
+S4_plot_load_pairs.csv,EN_abs_ps,Final-stage deviation from its interior class mean,ps,E_N
+S4_plot_load_pairs.csv,Nstar_13,Restricted-model continuous zero,stages,
+S4_plot_load_pairs.csv,Nstar_prime,Stage-derived continuous zero,stages,N*
+S4_plot_load_pairs.csv,R_stat,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,VDD,Supply voltage,V,V_DD
+S4_plot_load_pairs.csv,config,Registered load/input-slew configuration,,L0S0/L0S1/L1S0/L1S1
+S4_plot_load_pairs.csv,dbar_minus_ps,Mean negated falling-output interior-stage contribution,ps,dbar_-
+S4_plot_load_pairs.csv,dbar_plus_ps,Mean signed rising-output interior-stage contribution,ps,dbar_+
+S4_plot_load_pairs.csv,e1_ps,First-stage endpoint term,ps,e_1
+S4_plot_load_pairs.csv,eN_ps,Final-stage endpoint term,ps,e_N
+S4_plot_load_pairs.csv,edge,Propagation edge,,t_PHL/t_PLH
+S4_plot_load_pairs.csv,family,Logic topology,,NOR2/NAND2
+S4_plot_load_pairs.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S4_plot_load_pairs.csv,rho_e,Ratio of interior class means,,rho_e=dbar_+/dbar_-
+S4_plot_load_pairs.csv,temp_C,Temperature,degree C,T
+S4_plot_load_pairs.csv,source_csv,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,source_row_index,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,source_sha256,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,S_ps_per_stage,Main-text Eq. (4) slope,ps/stage,S
+S4_plot_load_pairs.csv,A_ps,Main-text Eq. (4) intercept,ps,A
+S4_plot_load_pairs.csv,Nstar,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,in_sector,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,observed_boundary,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,endpoint_source_rows,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,dataset_id,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,before,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,after,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,after_source_row,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,before_config,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,after_config,traceability field; not used in the manuscript,,
+S4_plot_load_pairs.csv,delta,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,E1_abs_ps,First-stage deviation from its interior class mean,ps,E_1
+S4_plot_slew_pairs.csv,EN_abs_ps,Final-stage deviation from its interior class mean,ps,E_N
+S4_plot_slew_pairs.csv,Nstar_13,Restricted-model continuous zero,stages,
+S4_plot_slew_pairs.csv,Nstar_prime,Stage-derived continuous zero,stages,N*
+S4_plot_slew_pairs.csv,R_stat,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,VDD,Supply voltage,V,V_DD
+S4_plot_slew_pairs.csv,config,Registered load/input-slew configuration,,L0S0/L0S1/L1S0/L1S1
+S4_plot_slew_pairs.csv,dbar_minus_ps,Mean negated falling-output interior-stage contribution,ps,dbar_-
+S4_plot_slew_pairs.csv,dbar_plus_ps,Mean signed rising-output interior-stage contribution,ps,dbar_+
+S4_plot_slew_pairs.csv,e1_ps,First-stage endpoint term,ps,e_1
+S4_plot_slew_pairs.csv,eN_ps,Final-stage endpoint term,ps,e_N
+S4_plot_slew_pairs.csv,edge,Propagation edge,,t_PHL/t_PLH
+S4_plot_slew_pairs.csv,family,Logic topology,,NOR2/NAND2
+S4_plot_slew_pairs.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S4_plot_slew_pairs.csv,rho_e,Ratio of interior class means,,rho_e=dbar_+/dbar_-
+S4_plot_slew_pairs.csv,temp_C,Temperature,degree C,T
+S4_plot_slew_pairs.csv,source_csv,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,source_row_index,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,source_sha256,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,S_ps_per_stage,Main-text Eq. (4) slope,ps/stage,S
+S4_plot_slew_pairs.csv,A_ps,Main-text Eq. (4) intercept,ps,A
+S4_plot_slew_pairs.csv,Nstar,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,in_sector,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,observed_boundary,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,endpoint_source_rows,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,dataset_id,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,before,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,after,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,after_source_row,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,before_config,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,after_config,traceability field; not used in the manuscript,,
+S4_plot_slew_pairs.csv,delta,traceability field; not used in the manuscript,,
+S5_boundary_intervals.csv,config,Registered load/input-slew configuration,,L0S0/L0S1/L1S0/L1S1
+S5_boundary_intervals.csv,family,Logic topology,,NOR2/NAND2
+S5_boundary_intervals.csv,intervals_json,traceability field; not used in the manuscript,,
+S5_boundary_intervals.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S5_boundary_intervals.csv,node_boundary_status,traceability field; not used in the manuscript,,
+S5_boundary_intervals.csv,tphl_groups_with_resolved_boundary,traceability field; not used in the manuscript,,
+S5_campaign_endpoint_Ddir_700.csv,B_ps,Precision-aware classification half-width,ps,B
+S5_campaign_endpoint_Ddir_700.csv,Ddir_ps,Directional difference between p-side and n-side delay increments,ps,D_dir
+S5_campaign_endpoint_Ddir_700.csv,N,Chain length,stages,N
+S5_campaign_endpoint_Ddir_700.csv,Q_DDIR_ps,Combined printed-delay rounding uncertainty,ps,Q_DDIR
+S5_campaign_endpoint_Ddir_700.csv,VDD,Supply voltage,V,V_DD
+S5_campaign_endpoint_Ddir_700.csv,class,traceability field; not used in the manuscript,,
+S5_campaign_endpoint_Ddir_700.csv,config,Registered load/input-slew configuration,,L0S0/L0S1/L1S0/L1S1
+S5_campaign_endpoint_Ddir_700.csv,edge,Propagation edge,,t_PHL/t_PLH
+S5_campaign_endpoint_Ddir_700.csv,family,Logic topology,,NOR2/NAND2
+S5_campaign_endpoint_Ddir_700.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S5_campaign_endpoint_Ddir_700.csv,temp_C,Temperature,degree C,T
+S5_plot_sign_sequences.csv,B_ps,Precision-aware classification half-width,ps,B
+S5_plot_sign_sequences.csv,Ddir_ps,Directional difference between p-side and n-side delay increments,ps,D_dir
+S5_plot_sign_sequences.csv,N,Chain length,stages,N
+S5_plot_sign_sequences.csv,Q_DDIR_ps,Combined printed-delay rounding uncertainty,ps,Q_DDIR
+S5_plot_sign_sequences.csv,VDD,Supply voltage,V,V_DD
+S5_plot_sign_sequences.csv,class,traceability field; not used in the manuscript,,
+S5_plot_sign_sequences.csv,config,Registered load/input-slew configuration,,L0S0/L0S1/L1S0/L1S1
+S5_plot_sign_sequences.csv,edge,Propagation edge,,t_PHL/t_PLH
+S5_plot_sign_sequences.csv,family,Logic topology,,NOR2/NAND2
+S5_plot_sign_sequences.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S5_plot_sign_sequences.csv,temp_C,Temperature,degree C,T
+S5_plot_sign_sequences.csv,source_csv,traceability field; not used in the manuscript,,
+S5_plot_sign_sequences.csv,source_row_index,traceability field; not used in the manuscript,,
+S5_plot_sign_sequences.csv,source_sha256,traceability field; not used in the manuscript,,
+S6_ratio_reinjection_counts.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S6_ratio_reinjection_counts.csv,r,p/n effective-threshold shift ratio,,r
+S6_ratio_reinjection_counts.csv,direct,traceability field; not used in the manuscript,,
+S6_ratio_reinjection_counts.csv,linear,traceability field; not used in the manuscript,,
+S6_ratio_reinjection_counts.csv,source_csv,traceability field; not used in the manuscript,,
+S6_ratio_reinjection_counts.csv,direct_source_row,traceability field; not used in the manuscript,,
+S6_ratio_reinjection_counts.csv,start_rows,traceability field; not used in the manuscript,,
+S6_ratio_reinjection_counts.csv,increment_source_rows,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_counts.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S7_pelgrom_full_matched_counts.csv,corner_type,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_counts.csv,corner_id,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_counts.csv,mode,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_counts.csv,edge,Propagation edge,,t_PHL/t_PLH
+S7_pelgrom_full_matched_counts.csv,samples,Number of samples,count,
+S7_pelgrom_full_matched_counts.csv,nMOS_count,nMOS-dominant category count,count,
+S7_pelgrom_full_matched_counts.csv,pMOS_count,pMOS-dominant category count,count,
+S7_pelgrom_full_matched_counts.csv,tie_count,Tie category count,count,
+S7_pelgrom_full_matched_counts.csv,nMOS_fraction,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_counts.csv,pMOS_fraction,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_counts.csv,tie_fraction,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_counts.csv,nMOS_cp_low,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_counts.csv,nMOS_cp_high,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_counts.csv,pMOS_cp_low,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_counts.csv,pMOS_cp_high,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_counts.csv,tie_cp_low,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_counts.csv,tie_cp_high,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_mcnemar.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S7_pelgrom_full_matched_mcnemar.csv,corner_id,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_mcnemar.csv,edge,Propagation edge,,t_PHL/t_PLH
+S7_pelgrom_full_matched_mcnemar.csv,samples,Number of samples,count,
+S7_pelgrom_full_matched_mcnemar.csv,pg_full_nMOS_count,Pelgrom full condition: nMOS count,,
+S7_pelgrom_full_matched_mcnemar.csv,pg_matched_nMOS_count,Pelgrom matched condition: nMOS count,,
+S7_pelgrom_full_matched_mcnemar.csv,both_nMOS,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_mcnemar.csv,pg_full_only_nMOS,Pelgrom full condition: only nMOS,,
+S7_pelgrom_full_matched_mcnemar.csv,pg_matched_only_nMOS,Pelgrom matched condition: only nMOS,,
+S7_pelgrom_full_matched_mcnemar.csv,neither_nMOS,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_mcnemar.csv,discordant_pairs,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_mcnemar.csv,difference_full_minus_matched,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_mcnemar.csv,exact_mcnemar_p_two_sided,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_mcnemar.csv,exact_method,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_mcnemar.csv,primary_outcome,traceability field; not used in the manuscript,,
+S7_pelgrom_full_matched_mcnemar.csv,tie_handling,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S7_plot_fractions.csv,campaign,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,corner_id,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,edge,Propagation edge,,t_PHL/t_PLH
+S7_plot_fractions.csv,samples,Number of samples,count,
+S7_plot_fractions.csv,nMOS_count,nMOS-dominant category count,count,
+S7_plot_fractions.csv,pMOS_count,pMOS-dominant category count,count,
+S7_plot_fractions.csv,tie_count,Tie category count,count,
+S7_plot_fractions.csv,source_csv,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,source_row_index,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,source_sha256,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,mode_key,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,dataset_id,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,nMOS_plot_fraction,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,pMOS_plot_fraction,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,tie_plot_fraction,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,corner_type,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,mode,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,nMOS_fraction,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,pMOS_fraction,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,tie_fraction,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,nMOS_cp_low,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,nMOS_cp_high,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,pMOS_cp_low,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,pMOS_cp_high,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,tie_cp_low,traceability field; not used in the manuscript,,
+S7_plot_fractions.csv,tie_cp_high,traceability field; not used in the manuscript,,
+S7_random_threshold_class_local_comparison.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S7_random_threshold_class_local_comparison.csv,edge,Propagation edge,,t_PHL/t_PLH
+S7_random_threshold_class_local_comparison.csv,sim3_corner_id,class-level random-threshold condition: corner id,,
+S7_random_threshold_class_local_comparison.csv,sim4_corner_id,local-offset random-threshold condition: corner id,,
+S7_random_threshold_class_local_comparison.csv,sim3_samples,class-level random-threshold condition: samples,,
+S7_random_threshold_class_local_comparison.csv,sim4_samples,local-offset random-threshold condition: samples,,
+S7_random_threshold_class_local_comparison.csv,sim3_nMOS_count,class-level random-threshold condition: nMOS count,,
+S7_random_threshold_class_local_comparison.csv,sim4_nMOS_count,local-offset random-threshold condition: nMOS count,,
+S7_random_threshold_class_local_comparison.csv,sim3_pMOS_count,class-level random-threshold condition: pMOS count,,
+S7_random_threshold_class_local_comparison.csv,sim4_pMOS_count,local-offset random-threshold condition: pMOS count,,
+S7_random_threshold_class_local_comparison.csv,sim3_tie_count,class-level random-threshold condition: tie count,,
+S7_random_threshold_class_local_comparison.csv,sim4_tie_count,local-offset random-threshold condition: tie count,,
+S7_random_threshold_class_local_comparison.csv,sim3_nMOS_fraction,class-level random-threshold condition: nMOS fraction,,
+S7_random_threshold_class_local_comparison.csv,sim4_nMOS_fraction,local-offset random-threshold condition: nMOS fraction,,
+S7_random_threshold_class_local_comparison.csv,difference_sim4_minus_sim3,traceability field; not used in the manuscript,,
+S7_random_threshold_class_local_comparison.csv,newcombe_low,traceability field; not used in the manuscript,,
+S7_random_threshold_class_local_comparison.csv,newcombe_high,traceability field; not used in the manuscript,,
+S7_random_threshold_class_local_comparison.csv,score_z,traceability field; not used in the manuscript,,
+S7_random_threshold_class_local_comparison.csv,score_p_raw,traceability field; not used in the manuscript,,
+S7_random_threshold_class_local_comparison.csv,holm_p_adjusted,traceability field; not used in the manuscript,,
+S7_random_threshold_class_local_comparison.csv,primary_outcome,traceability field; not used in the manuscript,,
+S7_random_threshold_class_local_comparison.csv,tie_handling,traceability field; not used in the manuscript,,
+S7_random_threshold_class_local_comparison.csv,raw_significant_0p05,traceability field; not used in the manuscript,,
+S7_random_threshold_class_local_comparison.csv,holm_significant_0p05,traceability field; not used in the manuscript,,
+S7_random_threshold_class_local_counts.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S7_random_threshold_class_local_counts.csv,campaign,traceability field; not used in the manuscript,,
+S7_random_threshold_class_local_counts.csv,corner_id,traceability field; not used in the manuscript,,
+S7_random_threshold_class_local_counts.csv,edge,Propagation edge,,t_PHL/t_PLH
+S7_random_threshold_class_local_counts.csv,samples,Number of samples,count,
+S7_random_threshold_class_local_counts.csv,nMOS_count,nMOS-dominant category count,count,
+S7_random_threshold_class_local_counts.csv,pMOS_count,pMOS-dominant category count,count,
+S7_random_threshold_class_local_counts.csv,tie_count,Tie category count,count,
+S8_S9_stage_model_metrics_100.csv,E1_abs_ps,First-stage deviation from its interior class mean,ps,E_1
+S8_S9_stage_model_metrics_100.csv,EN_abs_ps,Final-stage deviation from its interior class mean,ps,E_N
+S8_S9_stage_model_metrics_100.csv,Nstar_13,Restricted-model continuous zero,stages,
+S8_S9_stage_model_metrics_100.csv,Nstar_prime,Stage-derived continuous zero,stages,N*
+S8_S9_stage_model_metrics_100.csv,R_stat,traceability field; not used in the manuscript,,
+S8_S9_stage_model_metrics_100.csv,VDD,Supply voltage,V,V_DD
+S8_S9_stage_model_metrics_100.csv,config,Registered load/input-slew configuration,,L0S0/L0S1/L1S0/L1S1
+S8_S9_stage_model_metrics_100.csv,dbar_minus_ps,Mean negated falling-output interior-stage contribution,ps,dbar_-
+S8_S9_stage_model_metrics_100.csv,dbar_plus_ps,Mean signed rising-output interior-stage contribution,ps,dbar_+
+S8_S9_stage_model_metrics_100.csv,e1_ps,First-stage endpoint term,ps,e_1
+S8_S9_stage_model_metrics_100.csv,eN_ps,Final-stage endpoint term,ps,e_N
+S8_S9_stage_model_metrics_100.csv,edge,Propagation edge,,t_PHL/t_PLH
+S8_S9_stage_model_metrics_100.csv,family,Logic topology,,NOR2/NAND2
+S8_S9_stage_model_metrics_100.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S8_S9_stage_model_metrics_100.csv,rho_e,Ratio of interior class means,,rho_e=dbar_+/dbar_-
+S8_S9_stage_model_metrics_100.csv,temp_C,Temperature,degree C,T
+S8_plot_SA_plane.csv,E1_abs_ps,First-stage deviation from its interior class mean,ps,E_1
+S8_plot_SA_plane.csv,EN_abs_ps,Final-stage deviation from its interior class mean,ps,E_N
+S8_plot_SA_plane.csv,Nstar_13,Restricted-model continuous zero,stages,
+S8_plot_SA_plane.csv,Nstar_prime,Stage-derived continuous zero,stages,N*
+S8_plot_SA_plane.csv,R_stat,traceability field; not used in the manuscript,,
+S8_plot_SA_plane.csv,VDD,Supply voltage,V,V_DD
+S8_plot_SA_plane.csv,config,Registered load/input-slew configuration,,L0S0/L0S1/L1S0/L1S1
+S8_plot_SA_plane.csv,dbar_minus_ps,Mean negated falling-output interior-stage contribution,ps,dbar_-
+S8_plot_SA_plane.csv,dbar_plus_ps,Mean signed rising-output interior-stage contribution,ps,dbar_+
+S8_plot_SA_plane.csv,e1_ps,First-stage endpoint term,ps,e_1
+S8_plot_SA_plane.csv,eN_ps,Final-stage endpoint term,ps,e_N
+S8_plot_SA_plane.csv,edge,Propagation edge,,t_PHL/t_PLH
+S8_plot_SA_plane.csv,family,Logic topology,,NOR2/NAND2
+S8_plot_SA_plane.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S8_plot_SA_plane.csv,rho_e,Ratio of interior class means,,rho_e=dbar_+/dbar_-
+S8_plot_SA_plane.csv,temp_C,Temperature,degree C,T
+S8_plot_SA_plane.csv,source_csv,traceability field; not used in the manuscript,,
+S8_plot_SA_plane.csv,source_row_index,traceability field; not used in the manuscript,,
+S8_plot_SA_plane.csv,source_sha256,traceability field; not used in the manuscript,,
+S8_plot_SA_plane.csv,S_ps_per_stage,Main-text Eq. (4) slope,ps/stage,S
+S8_plot_SA_plane.csv,A_ps,Main-text Eq. (4) intercept,ps,A
+S8_plot_SA_plane.csv,Nstar,traceability field; not used in the manuscript,,
+S8_plot_SA_plane.csv,in_sector,traceability field; not used in the manuscript,,
+S8_plot_SA_plane.csv,observed_boundary,traceability field; not used in the manuscript,,
+S8_plot_SA_plane.csv,endpoint_source_rows,traceability field; not used in the manuscript,,
+S8_plot_SA_plane.csv,dataset_id,traceability field; not used in the manuscript,,
+S9_plot_NAND2_rho.csv,E1_abs_ps,First-stage deviation from its interior class mean,ps,E_1
+S9_plot_NAND2_rho.csv,EN_abs_ps,Final-stage deviation from its interior class mean,ps,E_N
+S9_plot_NAND2_rho.csv,Nstar_13,Restricted-model continuous zero,stages,
+S9_plot_NAND2_rho.csv,Nstar_prime,Stage-derived continuous zero,stages,N*
+S9_plot_NAND2_rho.csv,R_stat,traceability field; not used in the manuscript,,
+S9_plot_NAND2_rho.csv,VDD,Supply voltage,V,V_DD
+S9_plot_NAND2_rho.csv,config,Registered load/input-slew configuration,,L0S0/L0S1/L1S0/L1S1
+S9_plot_NAND2_rho.csv,dbar_minus_ps,Mean negated falling-output interior-stage contribution,ps,dbar_-
+S9_plot_NAND2_rho.csv,dbar_plus_ps,Mean signed rising-output interior-stage contribution,ps,dbar_+
+S9_plot_NAND2_rho.csv,e1_ps,First-stage endpoint term,ps,e_1
+S9_plot_NAND2_rho.csv,eN_ps,Final-stage endpoint term,ps,e_N
+S9_plot_NAND2_rho.csv,edge,Propagation edge,,t_PHL/t_PLH
+S9_plot_NAND2_rho.csv,family,Logic topology,,NOR2/NAND2
+S9_plot_NAND2_rho.csv,node,Predictive technology model identifier,,PTM65/PTM45
+S9_plot_NAND2_rho.csv,rho_e,Ratio of interior class means,,rho_e=dbar_+/dbar_-
+S9_plot_NAND2_rho.csv,temp_C,Temperature,degree C,T
+S9_plot_NAND2_rho.csv,source_csv,traceability field; not used in the manuscript,,
+S9_plot_NAND2_rho.csv,source_row_index,traceability field; not used in the manuscript,,
+S9_plot_NAND2_rho.csv,source_sha256,traceability field; not used in the manuscript,,
+S9_plot_NAND2_rho.csv,S_ps_per_stage,Main-text Eq. (4) slope,ps/stage,S
+S9_plot_NAND2_rho.csv,A_ps,Main-text Eq. (4) intercept,ps,A
+S9_plot_NAND2_rho.csv,Nstar,traceability field; not used in the manuscript,,
+S9_plot_NAND2_rho.csv,in_sector,traceability field; not used in the manuscript,,
+S9_plot_NAND2_rho.csv,observed_boundary,traceability field; not used in the manuscript,,
+S9_plot_NAND2_rho.csv,endpoint_source_rows,traceability field; not used in the manuscript,,
+S9_plot_NAND2_rho.csv,dataset_id,traceability field; not used in the manuscript,,
+S9_plot_NAND2_rho.csv,ordinal,traceability field; not used in the manuscript,,
+S9_plot_NAND2_rho.csv,marker_class,traceability field; not used in the manuscript,,
+S1_main_map_fresh_delay_context_700.csv,node,node; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,VDD,VDD; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,temp_C,temp C; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,N,N; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,edge,edge; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,acquisition_domain,acquisition domain; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,dwell_ns,dwell ns; exact provenance or domain field for the specified record,ns,
+S1_main_map_fresh_delay_context_700.csv,measurement_cycle,measurement cycle; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,fresh_delay_ps,Positive fresh end-to-end propagation delay in the 2-ns main-map first measurement cycle; never a single-stage delay,ps,t_fresh
+S1_main_map_fresh_delay_context_700.csv,Ddir_reported_ps,Published main-map directional difference; not overwritten by source precision,ps,
+S1_main_map_fresh_delay_context_700.csv,abs_Ddir_over_fresh_pct,100*abs(Ddir_reported_ps)/fresh_delay_ps,%,
+S1_main_map_fresh_delay_context_700.csv,source_id,source id; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,source_file,source file; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,source_sha256,source sha256; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,source_record_locator,source record locator; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,source_measure_name,source measure name; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,Ddir_source_ps,"Source-table unrounded directional difference, retained separately",ps,
+S1_main_map_fresh_delay_context_700.csv,source_ratio_pct,100*abs(Ddir_source_ps)/fresh_delay_ps,%,
+S1_main_map_fresh_delay_context_700.csv,source_table_sha256,source table sha256; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,source_table_row,source table row; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,fresh_deck_sha256,fresh deck sha256; exact provenance or domain field for the specified record,,
+S1_main_map_fresh_delay_context_700.csv,frozen_band_class,frozen band class; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,node,node; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,VDD,VDD; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,temp_C,temp C; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,N,N; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,edge,edge; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,history_id,history id; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,conditioned_delta_n_ps,conditioned delta n ps; exact provenance or domain field for the specified record,ps,
+M_conditioned_history_response_pairs252.csv,main_delta_n_ps,main delta n ps; exact provenance or domain field for the specified record,ps,
+M_conditioned_history_response_pairs252.csv,change_delta_n_ps,"Conditioned original-position minus 2-ns main-map value, matched on node/VDD/temperature/N/edge",ps,
+M_conditioned_history_response_pairs252.csv,conditioned_delta_p_ps,conditioned delta p ps; exact provenance or domain field for the specified record,ps,
+M_conditioned_history_response_pairs252.csv,main_delta_p_ps,main delta p ps; exact provenance or domain field for the specified record,ps,
+M_conditioned_history_response_pairs252.csv,change_delta_p_ps,"Conditioned original-position minus 2-ns main-map value, matched on node/VDD/temperature/N/edge",ps,
+M_conditioned_history_response_pairs252.csv,conditioned_Ddir_ps,conditioned Ddir ps; exact provenance or domain field for the specified record,ps,
+M_conditioned_history_response_pairs252.csv,main_Ddir_ps,main Ddir ps; exact provenance or domain field for the specified record,ps,
+M_conditioned_history_response_pairs252.csv,change_Ddir_ps,"Conditioned original-position minus 2-ns main-map value, matched on node/VDD/temperature/N/edge",ps,
+M_conditioned_history_response_pairs252.csv,conditioned_class,conditioned class; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,main_class,main class; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,conditioned_class_rule,conditioned class rule; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,main_class_rule,main class rule; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,rising_output_stage_count,rising output stage count; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,conditioned_source_sha256,conditioned source sha256; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,conditioned_source_row,conditioned source row; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,main_increment_source_sha256,main increment source sha256; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,main_increment_source_row,main increment source row; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,main_class_source_sha256,main class source sha256; exact provenance or domain field for the specified record,,
+M_conditioned_history_response_pairs252.csv,main_class_source_row,main class source row; exact provenance or domain field for the specified record,,
+THRESHOLD_IMPLEMENTATION_MAP.csv,source_family,source family; exact provenance or domain field for the specified record,,
+THRESHOLD_IMPLEMENTATION_MAP.csv,solver,solver; exact provenance or domain field for the specified record,,
+THRESHOLD_IMPLEMENTATION_MAP.csv,topology,topology; exact provenance or domain field for the specified record,,
+THRESHOLD_IMPLEMENTATION_MAP.csv,acquisition_domain,acquisition domain; exact provenance or domain field for the specified record,,
+THRESHOLD_IMPLEMENTATION_MAP.csv,device_role,"DUT, fresh input shaper, L1 load dummy, or DC calibration device; role-specific model state is not inferred from solver name",,
+THRESHOLD_IMPLEMENTATION_MAP.csv,perturbed_polarity,perturbed polarity; exact provenance or domain field for the specified record,,
+THRESHOLD_IMPLEMENTATION_MAP.csv,implementation_type,implementation type; exact provenance or domain field for the specified record,,
+THRESHOLD_IMPLEMENTATION_MAP.csv,parameter_name,parameter name; exact provenance or domain field for the specified record,,
+THRESHOLD_IMPLEMENTATION_MAP.csv,fresh_binding,fresh binding; exact provenance or domain field for the specified record,,
+THRESHOLD_IMPLEMENTATION_MAP.csv,perturbed_binding,perturbed binding; exact provenance or domain field for the specified record,,
+THRESHOLD_IMPLEMENTATION_MAP.csv,source_file,source file; exact provenance or domain field for the specified record,,
+THRESHOLD_IMPLEMENTATION_MAP.csv,source_sha256,source sha256; exact provenance or domain field for the specified record,,
+THRESHOLD_IMPLEMENTATION_MAP.csv,verification_status,Scope of source binding for the threshold implementation and model-state assignment.,,
+THRESHOLD_IMPLEMENTATION_MAP.csv,notes,notes; exact provenance or domain field for the specified record,,

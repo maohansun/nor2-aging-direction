@@ -1,0 +1,5 @@
+node,corner_id,edge,samples,pg_full_nMOS_count,pg_matched_nMOS_count,both_nMOS,pg_full_only_nMOS,pg_matched_only_nMOS,neither_nMOS,discordant_pairs,difference_full_minus_matched,exact_mcnemar_p_two_sided,exact_method,primary_outcome,tie_handling
+PTM45,S1C0347,tphl,2000,1188,1059,1037,151,22,790,173,6.45000000000000018e-02,7.42725175620867503E-25,conditional_binomial_two_sided,I(nMOS-dominant),tie_as_not_nMOS
+PTM45,S1C0347,tplh,2000,67,0,0,67,0,1933,67,3.35000000000000020e-02,1.35525271560688054E-20,conditional_binomial_two_sided,I(nMOS-dominant),tie_as_not_nMOS
+PTM65,S1C0135,tphl,2000,1109,1133,1066,43,67,824,110,-1.20000000000000002e-02,2.78508881256621675E-2,conditional_binomial_two_sided,I(nMOS-dominant),tie_as_not_nMOS
+PTM65,S1C0135,tplh,2000,0,0,0,0,0,2000,0,0.00000000000000000e+00,1.00000000000000000E+0,conditional_binomial_two_sided,I(nMOS-dominant),tie_as_not_nMOS

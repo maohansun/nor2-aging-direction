@@ -1,0 +1,13 @@
+﻿Test condition,Side,Edge,Pwave (ps),Pself (ps),Ireplay (ps),Interpretation
+"PTM65, 0.85 V, 85 °C, N = 11",p,tphl,0.197536,-0.130127,-0.001661,Relative interaction ≤ 20%
+"PTM65, 0.85 V, 85 °C, N = 11",p,tplh,-0.024620,0.947839,-0.001576,Relative interaction ≤ 20%
+"PTM65, 0.85 V, 85 °C, N = 11",n,tphl,-0.000297,0.847299,-0.000064,Additive within the absolute-residual criterion
+"PTM65, 0.85 V, 85 °C, N = 11",n,tplh,0.121252,0.013252,-0.000058,Additive within the absolute-residual criterion
+"PTM65, 0.75 V, 125 °C, N = 3",p,tphl,0.447776,-0.206510,-0.003066,Relative interaction ≤ 20%
+"PTM65, 0.75 V, 125 °C, N = 3",p,tplh,-0.038270,1.644485,-0.001971,Relative interaction ≤ 20%
+"PTM65, 0.75 V, 125 °C, N = 3",n,tphl,-0.002199,1.551051,-0.000263,Additive within the absolute-residual criterion
+"PTM65, 0.75 V, 125 °C, N = 3",n,tplh,0.281606,0.022259,-0.000068,Additive within the absolute-residual criterion
+"PTM45, 0.95 V, 125 °C, N = 9",p,tphl,0.103191,-0.080360,-0.000496,Additive within the absolute-residual criterion
+"PTM45, 0.95 V, 125 °C, N = 9",p,tplh,-0.014536,0.604132,-0.000778,Additive within the absolute-residual criterion
+"PTM45, 0.95 V, 125 °C, N = 9",n,tphl,-0.000109,0.479454,-0.000023,Additive within the absolute-residual criterion
+"PTM45, 0.95 V, 125 °C, N = 9",n,tplh,0.090063,0.006715,-0.000032,Additive within the absolute-residual criterion
