@@ -1,0 +1,60 @@
+* SIM1 canonical NOR2 run_id=S1R000298 corner_id=S1C0100 node=PTM65 VDD=0.85 T=125 N=5 state=fresh model_sha256=951e5f68d6ab774be0874d5380f752eeb4a61e1ff7826896c8a81979d513f625
+.option numdgt=15
+.temp 125
+.param VDD=0.850000
+.param L=65n
+.param WN=130n
+.param WP=520n
+.include "/home/eda/EQCC_ROUTE_A_FINAL_26-34/01_inputs/models/base/PTM65_fresh.lib"
+
+Vdd vdd 0 VDD
+Vin in 0 PULSE(0 VDD 1n 1p 1p 2n 10n)
+
+.subckt nor2_Xg01 y a b vdd vss
+MXg01Mp1 netp a vdd vdd pmos W='WP' L='L'
+MXg01Mp2 y b netp vdd pmos W='WP' L='L'
+MXg01Mn1 y a vss vss nmos W='WN' L='L'
+MXg01Mn2 y b vss vss nmos W='WN' L='L'
+.ends nor2_Xg01
+
+.subckt nor2_Xg02 y a b vdd vss
+MXg02Mp1 netp a vdd vdd pmos W='WP' L='L'
+MXg02Mp2 y b netp vdd pmos W='WP' L='L'
+MXg02Mn1 y a vss vss nmos W='WN' L='L'
+MXg02Mn2 y b vss vss nmos W='WN' L='L'
+.ends nor2_Xg02
+
+.subckt nor2_Xg03 y a b vdd vss
+MXg03Mp1 netp a vdd vdd pmos W='WP' L='L'
+MXg03Mp2 y b netp vdd pmos W='WP' L='L'
+MXg03Mn1 y a vss vss nmos W='WN' L='L'
+MXg03Mn2 y b vss vss nmos W='WN' L='L'
+.ends nor2_Xg03
+
+.subckt nor2_Xg04 y a b vdd vss
+MXg04Mp1 netp a vdd vdd pmos W='WP' L='L'
+MXg04Mp2 y b netp vdd pmos W='WP' L='L'
+MXg04Mn1 y a vss vss nmos W='WN' L='L'
+MXg04Mn2 y b vss vss nmos W='WN' L='L'
+.ends nor2_Xg04
+
+.subckt nor2_Xg05 y a b vdd vss
+MXg05Mp1 netp a vdd vdd pmos W='WP' L='L'
+MXg05Mp2 y b netp vdd pmos W='WP' L='L'
+MXg05Mn1 y a vss vss nmos W='WN' L='L'
+MXg05Mn2 y b vss vss nmos W='WN' L='L'
+.ends nor2_Xg05
+
+Xg01 n01 in 0 vdd 0 nor2_Xg01
+Xg02 n02 n01 0 vdd 0 nor2_Xg02
+Xg03 n03 n02 0 vdd 0 nor2_Xg03
+Xg04 n04 n03 0 vdd 0 nor2_Xg04
+Xg05 out n04 0 vdd 0 nor2_Xg05
+.tran 0.1p 6n 0 0.1p
+.measure tran tphl TRIG v(in) VAL=0.425000 RISE=1 TARG v(out) VAL=0.425000 FALL=1
+.measure tran tplh TRIG v(in) VAL=0.425000 FALL=1 TARG v(out) VAL=0.425000 RISE=1
+.measure tran vin_min MIN v(in) FROM=0.5n TO=5.0n
+.measure tran vin_max MAX v(in) FROM=0.5n TO=5.0n
+.measure tran vout_min MIN v(out) FROM=0.5n TO=5.0n
+.measure tran vout_max MAX v(out) FROM=0.5n TO=5.0n
+.end

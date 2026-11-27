@@ -1,0 +1,76 @@
+* SIM1 canonical NOR2 run_id=S1R000659 corner_id=S1C0220 node=PTM45 VDD=0.80 T=55 N=7 state=n_only model_sha256=9a74b012ca80146cbb536ea500bad72692562134d08f05507c5cbc32ab2949b6
+.option numdgt=15
+.temp 55
+.param VDD=0.800000
+.param L=45n
+.param WN=90n
+.param WP=360n
+.include "/home/eda/EQCC_ROUTE_A_FINAL_26-34/07_raw_measure/g1/aged_PTM45_n_T55_t10_i02.lib"
+
+Vdd vdd 0 VDD
+Vin in 0 PULSE(0 VDD 1n 1p 1p 2n 10n)
+
+.subckt nor2_Xg01 y a b vdd vss
+MXg01Mp1 netp a vdd vdd pmos W='WP' L='L'
+MXg01Mp2 y b netp vdd pmos W='WP' L='L'
+MXg01Mn1 y a vss vss nmos W='WN' L='L'
+MXg01Mn2 y b vss vss nmos W='WN' L='L'
+.ends nor2_Xg01
+
+.subckt nor2_Xg02 y a b vdd vss
+MXg02Mp1 netp a vdd vdd pmos W='WP' L='L'
+MXg02Mp2 y b netp vdd pmos W='WP' L='L'
+MXg02Mn1 y a vss vss nmos W='WN' L='L'
+MXg02Mn2 y b vss vss nmos W='WN' L='L'
+.ends nor2_Xg02
+
+.subckt nor2_Xg03 y a b vdd vss
+MXg03Mp1 netp a vdd vdd pmos W='WP' L='L'
+MXg03Mp2 y b netp vdd pmos W='WP' L='L'
+MXg03Mn1 y a vss vss nmos W='WN' L='L'
+MXg03Mn2 y b vss vss nmos W='WN' L='L'
+.ends nor2_Xg03
+
+.subckt nor2_Xg04 y a b vdd vss
+MXg04Mp1 netp a vdd vdd pmos W='WP' L='L'
+MXg04Mp2 y b netp vdd pmos W='WP' L='L'
+MXg04Mn1 y a vss vss nmos W='WN' L='L'
+MXg04Mn2 y b vss vss nmos W='WN' L='L'
+.ends nor2_Xg04
+
+.subckt nor2_Xg05 y a b vdd vss
+MXg05Mp1 netp a vdd vdd pmos W='WP' L='L'
+MXg05Mp2 y b netp vdd pmos W='WP' L='L'
+MXg05Mn1 y a vss vss nmos W='WN' L='L'
+MXg05Mn2 y b vss vss nmos W='WN' L='L'
+.ends nor2_Xg05
+
+.subckt nor2_Xg06 y a b vdd vss
+MXg06Mp1 netp a vdd vdd pmos W='WP' L='L'
+MXg06Mp2 y b netp vdd pmos W='WP' L='L'
+MXg06Mn1 y a vss vss nmos W='WN' L='L'
+MXg06Mn2 y b vss vss nmos W='WN' L='L'
+.ends nor2_Xg06
+
+.subckt nor2_Xg07 y a b vdd vss
+MXg07Mp1 netp a vdd vdd pmos W='WP' L='L'
+MXg07Mp2 y b netp vdd pmos W='WP' L='L'
+MXg07Mn1 y a vss vss nmos W='WN' L='L'
+MXg07Mn2 y b vss vss nmos W='WN' L='L'
+.ends nor2_Xg07
+
+Xg01 n01 in 0 vdd 0 nor2_Xg01
+Xg02 n02 n01 0 vdd 0 nor2_Xg02
+Xg03 n03 n02 0 vdd 0 nor2_Xg03
+Xg04 n04 n03 0 vdd 0 nor2_Xg04
+Xg05 n05 n04 0 vdd 0 nor2_Xg05
+Xg06 n06 n05 0 vdd 0 nor2_Xg06
+Xg07 out n06 0 vdd 0 nor2_Xg07
+.tran 0.1p 6n 0 0.1p
+.measure tran tphl TRIG v(in) VAL=0.400000 RISE=1 TARG v(out) VAL=0.400000 FALL=1
+.measure tran tplh TRIG v(in) VAL=0.400000 FALL=1 TARG v(out) VAL=0.400000 RISE=1
+.measure tran vin_min MIN v(in) FROM=0.5n TO=5.0n
+.measure tran vin_max MAX v(in) FROM=0.5n TO=5.0n
+.measure tran vout_min MIN v(out) FROM=0.5n TO=5.0n
+.measure tran vout_max MAX v(out) FROM=0.5n TO=5.0n
+.end

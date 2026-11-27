@@ -1,0 +1,46 @@
+{
+  "document": "S14_INDEPENDENT_AUDIT_RECEIPT",
+  "run_archive_sha256": "c5a79b24567489e72b0c197486c0ff56ec9030b3f9a6e0457935673c7a591683",
+  "run_dir": "NOR2_R1_STEP2_RUN_20261020T071530Z_54803",
+  "tool_sha256": "60d33105c0fdcdb1f1e174bc55ef9d9d95b4e7068dbf96c64baac62968ff7b9a",
+  "selection_sha256": "70f90cb054968e8694a8e982f2c539369abac45113ccfe1739b8b1d1611ba99d",
+  "ngspice_sha256": "adf27e44d69688337bb1ccad342445759293100d1ee0547e838ae4325a6648f9",
+  "ngspice_version": "ngspice-46 binary compiled with KLU support; runtime log of all 1188 A/B runs: \"Using SPARSE 1.3 as Direct Linear Solver\"",
+  "execution": {
+    "runs": 594,
+    "returncode_nonzero": 0,
+    "extraction_fail": 0,
+    "deck_sha_mismatch": 0,
+    "variant_or_log_sha_mismatch": 0,
+    "B_deck_structure_fail": 0,
+    "S0_variants_byte_identical": 198,
+    "S1": ".option reltol=1e-4; .tran 0.05p ... 0.05p",
+    "S2": ".option reltol=1e-4; .tran 0.025p ... 0.025p",
+    "log_flags": "only BSIM4 model-card warning \"toxe, toxp and dtox all given ... dtox ignored\", identical count in S0/S1/S2"
+  },
+  "F198": {
+    "point_edges": 132,
+    "replay_gate_pass": 132,
+    "main_printed_Ddir_equal_archived": "80/80",
+    "eightns_full_minus_archived_max_ps": 0.0,
+    "status": "PASS"
+  },
+  "S14": {
+    "sign_stable": "132/132",
+    "environment_mismatch": 0,
+    "stop_rule": false,
+    "delta_num_median_ps": 2.8532540884819088e-05,
+    "delta_num_max_ps": 0.00017319791409264873,
+    "max_abs_DS2_minus_DS0_ps": 0.000177768022250141,
+    "min_ratio_absDS2_over_delta_num": 42.336343667127394,
+    "near_zero_target_point_edges": 51,
+    "near_zero_min_abs_DS2_ps": 0.000736781590564369,
+    "identical_records_across_sets": 8,
+    "identical_note": "8 main-map/8-ns L0S0 tPHL pairs are bit-identical in S0, S1 and S2; not independent evidence",
+    "frozen_class_unchanged_reporting_rule": "132/132 (main map: printed .measure D_dir, as in frozen protocol; 8-ns: full-precision values, as archived)",
+    "full_precision_observation": "PTM45 0.95 V/125 C/N=9 tPHL main map: printed D_dir = -0.001 = -B in S0, S1 and S2 (unresolved, unchanged); full-precision D_dir = -0.00140 (S0), -0.00137 (S1, S2), i.e. beyond -B; reported as observation only, label not replaced",
+    "median_convention": "conventional (mean of two central values for even n)"
+  },
+  "vm_S14_POINT_RESULTS_recomputation_mismatches": 0,
+  "scope": "ngspice only; 66 preselected points (198 decks); sensitivity to reltol/step, not a proof of convergence; HSPICE not rerun"
+}
